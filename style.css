@@ -1,0 +1,82 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* border: 2px solid red; */
+}
+
+body {
+    height: 100vh;
+    justify-items: center;
+
+}
+
+h1 {
+    font-family: "Libertinus Keyboard";
+    background-image: linear-gradient(to right, #D3A84C, #ffec94, #E6BE69, #FFD87C);
+    background-clip: text;
+    color: transparent;
+
+
+    padding-top: 50px;
+    padding-bottom: 40px;
+    text-align: center;
+}
+
+h1 span {
+    font-size: 3rem;
+    box-shadow: 1px 1px 5px rgb(255, 233, 108);
+    color: blue;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 10px;
+    background-color: bisque;
+    width: 50%;
+    height: 40%;
+}
+
+#textArea {
+    width: 80%;
+    padding-top: 10px;
+    text-align: center;
+    font-family: "Poppins";
+    font-size: 1.5rem;
+    background-color: #ffffff00;
+    border: 0;
+    resize: none;
+}
+
+
+#textInput {
+    height: 25px;
+    border: none;
+    border-radius: 10px;
+    padding-left: 10px;
+}
+
+#countButton {
+    width: 120px;
+    height: 40px;
+    background-image: linear-gradient(to right,#4a00e0,#8e2de2 25%,#e833f4 50%,#8e2de2 75%,#4a00e0 100%);
+    background-size: 200% 100%;
+    margin-top: 20px;
+    padding: 10px;
+    /* background-color: #00000000; */
+    /* border-radius: 25%; */
+    border: none;
+    cursor: pointer;
+    box-shadow: 2px 2px;
+    transition: width 0.3s ease,height 0.3s ease,background-position 0.5s ease;
+    color: cornsilk;
+}
+
+#countButton:hover{
+    width: 130px;
+    height: 45px;
+    background-position: 100% 0;
+
+}
